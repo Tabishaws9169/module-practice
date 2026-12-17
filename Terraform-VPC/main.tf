@@ -22,3 +22,8 @@ module "alb" {
   vpc_id = module.vpc.vpc_id
   instances = module.ec2.instances
 }
+
+module "route53" {
+  source = "./modules/route53"
+ alb_dns_name = module.alb.alb_dns_name 
+}
