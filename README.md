@@ -1,7 +1,9 @@
 # Create and manage infrastructure using Terraform and automate the deployment process with GitHub Actions.
 
-![Project Flow](https://github.com/gauri17-pro/vpc-terraform-github-actions/assets/60473255/0e09102c-2949-4576-be43-39900a2c1a95)
- 
+Please note: this repository was created using 
+"DevOps Project: Mastering VPC Creation with Terraform & GitHub Actions Automation"
+by Code with Gauri - All credit to the creator.
+Added a route53 module to point this sample ALB to my domain - bigbytecloud.com using a cname record pointing to the ALB - url = http://modules.bigbytecloud.com
  ## Introduction 
  This GitHub project provides a comprehensive guide and a set of resources to create and manage infrastructure using Terraform and automate the deployment process using GitHub Actions. 
  
